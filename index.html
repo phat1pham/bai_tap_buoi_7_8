@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Bài tập buổi 7-8</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <!-- Bootstrap CSS v5.2.1 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+</head>
+
+<body>
+    <div class="" style="max-width: 900px; margin: auto;">
+        <h1 class="text-center">BÀI TẬP ARRAY</h1>
+        <select id="chucNang" class="form-select" aria-label="Default select example">
+            <option selected>Chọn chức năng</option>
+            <option value=1>1. Tổng các số dương trong mảng.</option>
+            <option value=2>2. Đếm có bao nhiêu số dương trong mảng.</option>
+            <option value=3>3. Tìm số nhỏ nhất trong mảng.</option>
+            <option value=4>4. Tìm số dương nhỏ nhất trong mảng.</option>
+            <option value=5>5. Tìm số chẵn cuối cùng trong mảng. Nếu mảng không có giá trị chẵn thì trả về -1.
+            </option>
+            <option value=6>6. Đổi chỗ 2 giá trị trong mảng theo vị trí (Cho nhập vào 2 vị trí muốn đổi chỗ giá trị).
+            </option>
+            <option value=7>7. Sắp xếp mảng theo thứ tự tăng dần.</option>
+            <option value=8>8. Tìm số nguyên tố đầu tiên trong mảng. Nếu mảng không có số nguyên tố thì trả về – 1.
+            </option>
+            <option value=9>9. Nhập thêm 1 mảng số thực, tìm xem trong mảng có bao nhiêu số nguyên?</option>
+            <option value=10>10. So sánh số lượng số dương và số lượng số âm xem số nào nhiều hơn.</option>
+        </select>
+        <div class="mt-4">
+            <label for="giaTri">Nhập số nguyên:</label>
+            <input type="number" id="giaTri" class="w-50" name="integer" step="1" placeholder="Ví dụ: -5, 0, 10">
+            <button id="themSo" type="button" class="btn btn-info my-2 me-2">Thêm số</button>
+            <button id="lamLai" type="button" class="btn btn-secondary my-2 me-2">Làm lại</button>
+            <div class="d-flex align-items-center">
+                <p class="my-2 me-2">Mảng gốc:</p>
+                <p id="giaTri2" class="border rounded-2 my-2 p-1 w-50 align-content-center" style="height: 40px;"></p>
+            </div>
+            <div id="viTri" class="d-none align-items-center mt-4">
+                <input type="number" id="viTri1" class="w-25 me-5" name="integer" step="1" placeholder="Nhập vị trí số 1">
+                <input type="number" id="viTri2" class="w-25" name="integer" step="1" placeholder="Nhập vị trí số 2">
+            </div>
+        </div>
+        <div class="mt-4 d-flex">
+            <button id="thucHien" type="button" class="btn btn-primary my-2 me-2">Thực hiện</button>
+            <p id="ketQua" class="border rounded-2 bg-success text-white my-2 p-1 w-25 align-content-center"
+                style="height: 40px;"></p>
+        </div>
+    </div>
+    <script src="/index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
